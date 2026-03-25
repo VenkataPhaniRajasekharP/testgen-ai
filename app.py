@@ -24,7 +24,6 @@ with st.sidebar:
     st.write("✅ Smart Priority")
 
     st.markdown("---")
-    st.info("Built for You 🚀")
 
 def assign_priority(df):
     def get_priority(scenario):
