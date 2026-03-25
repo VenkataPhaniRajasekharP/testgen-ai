@@ -7,7 +7,7 @@ def generate_test_cases(requirement, api_name="", method="", endpoint="", reques
 
     # Base prompt
     prompt = f"""
-Generate test cases for the below requirement.
+Behave like a Senior QA Engineer and Generate test cases for the below requirement.
 
 Requirement:
 {requirement}
